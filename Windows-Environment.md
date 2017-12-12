@@ -9,13 +9,13 @@ We use [MSYS2](http://www.msys2.org/) to provide Windows with necessary tools an
 ## MSYS2 Installation and Configuration
 
 * Download an MSYS2 installer according to your system:
- * 32-bit Windows: http://sourceforge.net/projects/msys2/files/Base/i686/msys2-i686-20150916.exe/download
- * 64-bit Windows: http://sourceforge.net/projects/msys2/files/Base/x86_64/msys2-x86_64-20150916.exe/download
+  * 32-bit Windows: http://sourceforge.net/projects/msys2/files/Base/i686/msys2-i686-20150916.exe/download
+  * 64-bit Windows: http://sourceforge.net/projects/msys2/files/Base/x86_64/msys2-x86_64-20150916.exe/download
 * Run it.
 * Do not change the default settings.
 * Add the following to the system `PATH` (if you already have Python installed, add the following after the path to Python):
- * 32-bit MSYS2: `C:\msys32\usr\bin;C:\msys32\mingw32\bin`
- * 64-bit MSYS2: `C:\msys64\usr\bin;C:\msys64\mingw64\bin`
+  * 32-bit MSYS2: `C:\msys32\usr\bin;C:\msys32\mingw32\bin`
+  * 64-bit MSYS2: `C:\msys64\usr\bin;C:\msys64\mingw64\bin`
 
 ## MSYS2 Update
 
