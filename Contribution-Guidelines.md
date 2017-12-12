@@ -4,4 +4,4 @@ Any contributions are welcome!
 * For reporting issues or feature requests, use the [issue tracker](https://github.com/avast-tl/retdec/issues).
 * For more details about the project, see the [wiki](https://github.com/avast-tl/retdec/wiki).
 
-When submitting code changes, please respect [our coding conventions](https://github.com/avast-tl/retdec/wiki/CodingConventions).
+When submitting code changes, please respect our [coding conventions](https://github.com/avast-tl/retdec/wiki/Coding-Conventions).
