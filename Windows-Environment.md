@@ -1,0 +1,48 @@
+## Introduction
+
+This page shows how to set up an environment needed to build, install, and run RetDec or related projects on Microsoft Windows.
+
+We use [MSYS2](http://www.msys2.org/) to provide Windows with necessary tools and libraries.
+
+**Note**: This is not the only way of setting up the environment. However, it is the only way that we have actually tested and used ourselves.
+
+## MSYS2 Installation and Configuration
+
+* Download an MSYS2 installer according to your system:
+ * 32-bit Windows: http://sourceforge.net/projects/msys2/files/Base/i686/msys2-i686-20150916.exe/download
+ * 64-bit Windows: http://sourceforge.net/projects/msys2/files/Base/x86_64/msys2-x86_64-20150916.exe/download
+* Run it.
+* Do not change the default settings.
+* Add the following to the system `PATH` (if you already have Python installed, add the following after the path to Python):
+ * 32-bit MSYS2: `C:\msys32\usr\bin;C:\msys32\mingw32\bin`
+ * 64-bit MSYS2: `C:\msys64\usr\bin;C:\msys64\mingw64\bin`
+
+## MSYS2 Update
+
+It is the best to update all MSYS2 packages after installation:
+* Open MSYS2 terminal -- shortcut should appear desktop after MSYS2 was installed.
+* Run: `pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime`
+* Run: `pacman -Syu`
+
+## Installation of Needed Packages
+
+Open an MSYS2 terminal and according to the project's requirements, install all the needed packages.
+
+### CMake
+
+* 32-bit MSYS2: `pacman -S mingw-w64-i686-cmake`
+* 64-bit MSYS2: `pacman -S mingw-w64-x86_64-cmake`
+
+### Doxygen + Graphviz (Includes Dot)
+
+* `pacman -S doxygen`
+* Unfortunately, Graphviz (Dot) needs to be installed from an external source: https://graphviz.gitlab.io/_pages/Download/Download_windows.html
+
+### GNU Bison and Flex
+
+* `pacman -S bison flex`
+
+### GNU Tar, UPX, bc, openssh (scp), etc.
+
+* `pacman -S tar upx bc openssh`
+* You can install whatever else you want (e.g. `make`, `git`, `gdb`, `man`)
