@@ -2,9 +2,9 @@
 
 Any contributions are welcome!
 
-* Code changes are to be submitted via [pull requests](https://github.com/avast-tl/retdec/pulls).
-* For reporting issues or feature requests, use the [issue tracker](https://github.com/avast-tl/retdec/issues).
-* For more details about the project, see the [wiki](https://github.com/avast-tl/retdec/wiki).
+* Code changes are to be submitted via pull requests.
+* For reporting issues or feature requests, use the GitHub issue tracker.
+* For more details about the project, see our wiki.
 
 ## Coding Conventions
 
