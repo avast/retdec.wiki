@@ -13,14 +13,14 @@ We use [MSYS2](http://www.msys2.org/) to provide Windows with necessary tools an
   * 64-bit Windows: http://sourceforge.net/projects/msys2/files/Base/x86_64/msys2-x86_64-20150916.exe/download
 * Run it.
 * Do not change the default settings.
-* Add the following to the system `PATH` (if you already have Python installed, add the following after the path to Python):
+* Add the following path to the system `PATH` (if you already have Python installed, add the following after the path to Python):
   * 32-bit MSYS2: `C:\msys32\usr\bin;C:\msys32\mingw32\bin`
   * 64-bit MSYS2: `C:\msys64\usr\bin;C:\msys64\mingw64\bin`
 
 ## MSYS2 Update
 
-It is the best to update all MSYS2 packages after installation:
-* Open MSYS2 terminal -- shortcut should appear desktop after MSYS2 was installed.
+After the installation, we recommend updating all MSYS2 packages.
+* Open an MSYS2 terminal -- a shortcut should appear on your desktop after the installation.
 * Run: `pacman --needed -Sy bash pacman pacman-mirrors msys2-runtime`
 * Run: `pacman -Syu`
 
@@ -33,16 +33,17 @@ Open an MSYS2 terminal and according to the project's requirements, install all 
 * 32-bit MSYS2: `pacman -S mingw-w64-i686-cmake`
 * 64-bit MSYS2: `pacman -S mingw-w64-x86_64-cmake`
 
-### Doxygen + Graphviz (Includes Dot)
+### Doxygen + Graphviz
 
-* `pacman -S doxygen`
-* Unfortunately, Graphviz (Dot) needs to be installed from an external source: https://graphviz.gitlab.io/_pages/Download/Download_windows.html
+* Doxygen: http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.13-setup.exe
+* Graphviz: https://graphviz.gitlab.io/_pages/Download/windows/graphviz-2.38.msi
 
 ### GNU Bison and Flex
 
 * `pacman -S bison flex`
 
-### GNU Tar, UPX, bc, openssh (scp), etc.
+### GNU Tar, UPX, bc, wget, etc.
 
-* `pacman -S tar upx bc openssh`
-* You can install whatever else you want (e.g. `make`, `git`, `gdb`, `man`)
+* `pacman -S tar upx bc wget`
+
+You can also install additional applications if you want (e.g. `make`, `git`, `gdb`, `man`), but they are not necessary for running RetDec or related tools.
