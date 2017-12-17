@@ -47,11 +47,17 @@ Open an MSYS2 terminal and according to the project's requirements, install all 
 
 ### GNU Tar, UPX, bc, wget, etc.
 
+Note: If you use 64-bit MSYS2 and the command below fails with errors, see [#30](https://github.com/avast-tl/retdec/issues/30) or the Troubleshooting section below for a workaround.
+
 * `pacman -S tar upx bc wget`
 
 You can also install additional applications if you want (e.g. `make`, `git`, `gdb`, `man`), but they are not necessary for running RetDec or related tools.
 
 ## Troubleshooting
+
+### When running 'pacman -S tar upx bc wget', I get errors of the form 'failed retrieving file from repo.msys2.org : Maximum file size exceeded'.
+
+Unfortunately, this seems to be a [known bug](https://github.com/Alexpux/MSYS2-packages/issues/924) in MSYS2. As suggested in [#30](https://github.com/avast-tl/retdec/issues/30), the workaround is to download and install the offending package(s) manually.
 
 ### When running 'bash decompile.sh file.exe', I get weird errors, such as 'fileinfo: No such file or directory' or 'dirname: command not found'.
 
