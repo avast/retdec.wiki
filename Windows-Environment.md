@@ -51,5 +51,6 @@ You can also install additional applications if you want (e.g. `make`, `git`, `g
 
 ## Troubleshooting
 
-* When running `bash decompile.sh file.exe`, I get weird errors, such as `fileinfo: No such file or directory` or `dirname: command not found`.
-  * You are probably running Windows 10 with [Windows Subsystem for Linux](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) (WSL). You have to ensure that in your system `PATH`, the path to programs from MSYS2 is put **before** the path to programs from WSL. For more details, see [#18](https://github.com/avast-tl/retdec/issues/18).
+### When running 'bash decompile.sh file.exe', I get weird errors, such as 'fileinfo: No such file or directory' or 'dirname: command not found'.
+
+You are probably running Windows 10 with [Windows Subsystem for Linux](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) (WSL). You have to ensure that in your system `PATH`, the path to programs from MSYS2 is placed **before** the path to programs from WSL. For more details, see [#18](https://github.com/avast-tl/retdec/issues/18).
