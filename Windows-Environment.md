@@ -16,6 +16,7 @@ We use [MSYS2](http://www.msys2.org/) to provide Windows with necessary tools an
 * Add the following path to the system `PATH` (if you already have Python installed, add the following after the path to Python):
   * 32-bit MSYS2: `C:\msys32\usr\bin;C:\msys32\mingw32\bin`
   * 64-bit MSYS2: `C:\msys64\usr\bin;C:\msys64\mingw64\bin`
+* If you are running Windows 10 with [Windows Subsystem for Linux](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) (WSL), ensure that you put the above path **before** the path to programs from WSL. Otherwise, you will get errors when running decompilations (see [#18](https://github.com/avast-tl/retdec/issues/18)).
 
 ## MSYS2 Update
 
