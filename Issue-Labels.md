@@ -1,20 +1,20 @@
-List and description of [labels](https://github.com/avast-tl/retdec/labels) used in the RetDec project:
-* Type. What is the issue's general nature?
+An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDec and all related projects:
+* Type. What is the general nature of the issue?
   * ![#ee0701](https://placehold.it/15/ee0701/000000?text=+) `bug` - Issues that make RetDec broken.
   * ![#023BCA](https://placehold.it/15/023BCA/000000?text=+) `enhancement` - Improvements of existing features, infrastructure, sources, etc.
-  * ![#33aa3f](https://placehold.it/15/33aa3f/000000?text=+) `new-feature` - Brand new functionality.
+  * ![#33aa3f](https://placehold.it/15/33aa3f/000000?text=+) `new-feature` - Brand-new functionality.
 * Priority. Used only to emphasize very important issues.
   * ![#cc0033](https://placehold.it/15/cc0033/000000?text=+) `high-priority`
 * Phase. What phase(s) are impacted?
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-build` - RetDec can not be built.
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-install` - RetDec can not be installed.
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-run` - RetDec fails during execution (e.g. segmentation fault, bad alloc, assert).
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-output` - RetDec's output is wrong.
-* Operating system. Which OS is affected? Issue can be specific to multiple OSs (e.g. Linux and MacOS). If it is not OS specific (i.e. it applies to all OSs), tag is not used.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-build` - Build phase.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-install` - Installation phase.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-run` - Program execution.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-output` - Unexpected output.
+* Operating system. Which OS is affected? An issue can be specific to multiple OSs (e.g. Linux and MacOS). If it is not OS specific (i.e. it applies to all OSs), the tag is not used.
   * ![#bfd4f2](https://placehold.it/15/bfd4f2/000000?text=+) `O-linux`
   * ![#bfd4f2](https://placehold.it/15/bfd4f2/000000?text=+) `O-macos`
   * ![#bfd4f2](https://placehold.it/15/bfd4f2/000000?text=+) `O-windows`
-* Question. 
+* Question.
   * ![#cc317c](https://placehold.it/15/cc317c/000000?text=+) `Q-question` - Someone asks something we (anyone) answer(s) and close.
   * ![#cc317c](https://placehold.it/15/cc317c/000000?text=+) `Q-discussion` - Requires or encourages further conversation to figure out what to do.
 * Status. What is the current issue's state?
@@ -22,11 +22,11 @@ List and description of [labels](https://github.com/avast-tl/retdec/labels) used
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-wontfix`
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-duplicate`
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-pending` - Something needs to happen before this can be solved. Often used with references to other issues.
-* Component. What RetDec's component is the issue related to?
-  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-<repository>[-part]` - Issue is related to `repository`, and optionally its `part`. E.g. `C-retdec-scripts`, `C-fileformat`, `C-fileformat-fileinfo`. Issues related to the repository to which Issue Tracker belongs do not need to be labeled. I.e. issues from `retdec` repository are not labeled with `C-retdec`.
+* Component. What component is the issue related to?
+  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-<repository>[-part]` - Issue is related to `repository`, and optionally its `part`. For example, `C-retdec-scripts`, `C-fileformat`, `C-fileformat-fileinfo`. Issues related to the repository to which the issue tracker belongs do not need to be labeled. That is, issues from the `retdec` repository are not labeled with `C-retdec`.
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-docs` - Metacomponent for any documentation-related issues.
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-build-system` - Metacomponent for any build-system-related issues (CMake, Git submodule, C++ packages, etc.).
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-continuous-integration` - Metacomponent for any continuous-integration-related issues.
-* Development. What could you help us with? In general, you can help us with any open, unassigned issue(s). However, some issues may be tagged with the following special labels.
+* Development. What could you help us with? In general, you can help us with any open, unassigned issue(s). However, some issues may be tagged with the following specific labels.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - Issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
-  * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we won't do it. It is on the comminuty.
+  * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we won't do it. It is on the community.
