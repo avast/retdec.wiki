@@ -1,15 +1,15 @@
-An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDec and all related projects:
+An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDec and related tools:
 * Type. What is the general nature of the issue?
-  * ![#ee0701](https://placehold.it/15/ee0701/000000?text=+) `bug` - Issues that make RetDec broken.
-  * ![#023BCA](https://placehold.it/15/023BCA/000000?text=+) `enhancement` - Improvements of existing features, infrastructure, sources, etc.
+  * ![#ee0701](https://placehold.it/15/ee0701/000000?text=+) `bug` - An error that causes a tool to produce an incorrect or unexpected result, or to behave in unintended ways.
+  * ![#023BCA](https://placehold.it/15/023BCA/000000?text=+) `enhancement` - An improvement of existing features.
   * ![#33aa3f](https://placehold.it/15/33aa3f/000000?text=+) `new-feature` - Brand-new functionality.
 * Priority. Used only to emphasize very important issues.
   * ![#cc0033](https://placehold.it/15/cc0033/000000?text=+) `high-priority`
 * Phase. What phase(s) are impacted?
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-build` - Build phase.
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-install` - Installation phase.
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-run` - Program execution.
-  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-output` - Unexpected output.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-build` - Build of a tool.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-install` - Installation of a tool.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-run` - Tool execution.
+  * ![#fbca04](https://placehold.it/15/fbca04/000000?text=+) `P-output` - Unexpected output from a tool.
 * Operating system. Which OS is affected? An issue can be specific to multiple OSs (e.g. Linux and MacOS). If it is not OS specific (i.e. it applies to all OSs), the tag is not used.
   * ![#bfd4f2](https://placehold.it/15/bfd4f2/000000?text=+) `O-linux`
   * ![#bfd4f2](https://placehold.it/15/bfd4f2/000000?text=+) `O-macos`
@@ -28,5 +28,5 @@ An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDe
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-build-system` - Metacomponent for any build-system-related issues (CMake, Git submodule, C++ packages, etc.).
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-continuous-integration` - Metacomponent for any continuous-integration-related issues.
 * Development. What could you help us with? In general, you can help us with any open, unassigned issue(s). However, some issues may be tagged with the following specific labels.
-  * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - Issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
-  * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we won't do it. It is on the community.
+  * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - The issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
+  * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we will not do it by ourselves. It is up to you or the community to do it.
