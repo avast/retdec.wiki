@@ -17,7 +17,7 @@
 * What are you planing to do about it?
   * Short/Mid term:
     * Reduce the number of nodes (repositories):
-      * Moving some 3rd party libraries to prerequisites (e.g. `googletest`).
+      * Move some 3rd party libraries to prerequisites (e.g. `googletest`).
       * If possible, get rid of some libraries (e.g. `pdbparser`).
     * Reduce the number of edges (dependencies):
       * Copying small amounts of common code to multiple places.
