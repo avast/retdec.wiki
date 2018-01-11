@@ -6,7 +6,7 @@ We use [MSYS2](http://www.msys2.org/) to provide Windows with necessary tools an
 
 Notes:
 * This is not the only way of setting up the environment. However, it is the only way that we have actually tested and used ourselves.
-* At the moment, use of [Windows Subsystem for Linux](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) on Windows 10 to run RetDec is not supported. You will have to uses MSYS2 or a similar environment.
+* At the moment, use of [Windows Subsystem for Linux](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) on Windows 10 to run RetDec is not supported (see [#85](https://github.com/avast-tl/retdec/issues/85)). You will have to uses MSYS2 or a similar environment.
 
 ## MSYS2 Installation and Configuration
 
