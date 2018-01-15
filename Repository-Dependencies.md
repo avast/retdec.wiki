@@ -1,4 +1,4 @@
-![Graph of git submodules dependencies](https://github.com/avast-tl/retdec/blob/master/doc/git-submodule-deps/git-submodule-deps.png)
+![Graph of git submodules dependencies](https://github.com/avast-tl/retdec/raw/8c4b23dbbf0f2baaf6f2309fc189b054f58250ea/doc/git-submodule-deps/git-submodule-deps.png)
 
 # Notes
 
