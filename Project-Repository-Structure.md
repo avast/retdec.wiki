@@ -29,7 +29,7 @@ This solution has the following disadvantages:
 
 How did we come to this:
 * Originally (before open-sourcing), everything was in one giant internal repository (including sources of third-party projects, regression tests, etc.). It was messy but easy to develop.
-* Before open-sourcing, we wanted to split the repository into its logical parts, so that they can be built, used, and develop independently.
+* Before open-sourcing, we wanted to split the repository into its logical parts, so that they can be built, used, and developed independently.
 * We decided to create a separete git repository for every logical component and link them together via git submodule mechanism. The dependency tree looked like this:
 [![Graph of git submodules dependencies](https://github.com/avast-tl/retdec/raw/8c4b23dbbf0f2baaf6f2309fc189b054f58250ea/doc/git-submodule-deps/git-submodule-deps.png)](https://github.com/avast-tl/retdec/raw/8c4b23dbbf0f2baaf6f2309fc189b054f58250ea/doc/git-submodule-deps/git-submodule-deps.png)
 * This proved confusing ([#72](https://github.com/avast-tl/retdec/issues/72)), hard to maintain, slow to develop, and exhibited several other issues like [#14](https://github.com/avast-tl/retdec/issues/14), [#48](https://github.com/avast-tl/retdec/issues/48).
