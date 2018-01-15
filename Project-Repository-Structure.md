@@ -1,4 +1,4 @@
-# Present state
+# Present State
 
 After initial struggles and mistakes (see [Past States](https://github.com/avast-tl/retdec/wiki/Repository-Dependencies/_edit#past-states)), we settled on the following structure of the RetDec project repositories:
 * Sources of all the libraries and tools that make up RetDec are in a single repository called `retdec`.
