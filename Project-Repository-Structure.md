@@ -14,7 +14,7 @@ After initial struggles and mistakes (see [Past States](https://github.com/avast
 
 # Advantages
 
-This solutions has the following advantages:
+This solution has the following advantages:
 * Simple. No git submodules, C++ dependency managers, etc. Only CMake external projects.
 * Development-friendly. A single repository solution is the fastest and most comfortable option for development.
 * Clean. CMake external projects keep the third-party sources out of the `retdec` repository and provide an elegant way to reference particular versions used by RetDec.
