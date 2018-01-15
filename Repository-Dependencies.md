@@ -1,12 +1,9 @@
-![Graph of git submodules dependencies](https://github.com/avast-tl/retdec/raw/8c4b23dbbf0f2baaf6f2309fc189b054f58250ea/doc/git-submodule-deps/git-submodule-deps.png)
+[![Graph of git submodules dependencies](https://github.com/avast-tl/retdec/raw/8c4b23dbbf0f2baaf6f2309fc189b054f58250ea/doc/git-submodule-deps/git-submodule-deps.png)](https://github.com/avast-tl/retdec/raw/8c4b23dbbf0f2baaf6f2309fc189b054f58250ea/doc/git-submodule-deps/git-submodule-deps.png)
 
 # Notes
 
 * These are `git submodule` dependencies between repositories in [avast-tl](https://github.com/avast-tl).
 * Repositories in [avast-tl](https://github.com/avast-tl) may have more 3rd party dependencies, which are not repositories in [avast-tl](https://github.com/avast-tl) and are not managed via `git submodule`. Such dependencies are not shown here. Example: `openssl` dependency of [fileformat](https://github.com/avast-tl/fileformat).
-* Dot source is [here](https://github.com/avast-tl/retdec/blob/master/doc/git-submodule-deps/git-submodule-deps.dot).
-* Full PNG is [here](https://github.com/avast-tl/retdec/blob/master/doc/git-submodule-deps/git-submodule-deps.png).
-* You can generate PDF (and many other formats) by running `dot -Tpdf git-submodule-deps.dot -o git-submodule-deps.pdf`.
 
 # FAQ
 
