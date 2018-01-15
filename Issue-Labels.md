@@ -23,9 +23,9 @@ An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDe
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-duplicate`
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-pending` - Something needs to happen before this can be solved. Often used with references to other issues.
 * Component. What component is the issue related to?
-  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-<repository>[-part]` - Issue is related to `repository`, and optionally its `part`. For example, `C-retdec-scripts`, `C-fileformat`, `C-fileformat-fileinfo`. Issues related to the repository to which the issue tracker belongs do not need to be labeled. That is, issues from the `retdec` repository are not labeled with `C-retdec`.
+  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-$PART` - Issue is related to the given part. For example, `C-fileformat` means that the issue is related to the `fileformat` library.
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-docs` - Metacomponent for any documentation-related issues.
-  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-build-system` - Metacomponent for any build-system-related issues (CMake, Git submodule, C++ packages, etc.).
+  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-build-system` - Metacomponent for any build-system-related issues (e.g. CMake).
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-continuous-integration` - Metacomponent for any continuous-integration-related issues.
 * Development. What could you help us with? In general, you can help us with any open, unassigned issue(s). However, some issues may be tagged with the following specific labels.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - The issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
