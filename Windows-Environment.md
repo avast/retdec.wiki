@@ -49,7 +49,7 @@ Open an MSYS2 terminal and according to the project's requirements, install all 
 
 Note: If you use 64-bit MSYS2 and the command below fails with errors, see [#30](https://github.com/avast-tl/retdec/issues/30) or the Troubleshooting section below for a workaround.
 
-* `pacman -S patch tar upx bc wget`
+* `pacman -S tar upx bc wget`
 
 You can also install additional applications if you want (e.g. `make`, `git`, `gdb`, `man`), but they are not necessary for running RetDec or related tools.
 
