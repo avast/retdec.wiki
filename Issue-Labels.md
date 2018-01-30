@@ -30,3 +30,5 @@ An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDe
 * Development. What could you help us with? In general, you can help us with any open, unassigned issue(s). However, some issues may be tagged with the following specific labels.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - The issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we will not do it by ourselves. It is up to you or the community to do it.
+* Tag. Miscellaneous tags.
+  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-delphi` - issue is dealing with binaries produced from Delphi sources.
