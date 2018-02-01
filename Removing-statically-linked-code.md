@@ -9,7 +9,7 @@ There are several ways to create and use custom signature files.
 This options creates files with Yara signatures from given library and uses them in the decompilation process. This option can be used multiple times for as many libraries as necessary. As signatures are recreated again during every decompilation with this option, it is best for one-use only cases or for creating signature files for later use. Created files have **.yara** suffix and can be found in the output directory.
 
 ### 2. Option `--static-code-sigfile path/to/signatures.yara`
-This option uses already created rules by previous decompilation with `--static-code-archive path/to/library.a` option or by using `retdec-signature-from-library-creator.sh` script. Input files can be either text .yara or [compiled .yarac files](https://github.com/avast-tl/retdec/wiki/_new#compilation-of-text-yara-signatures).
+This option uses already created rules by previous decompilation with `--static-code-archive path/to/library.a` option or by using `retdec-signature-from-library-creator.sh` script. Input files can be either text .yara or [compiled .yarac files](https://github.com/avast-tl/retdec/wiki/#compilation-of-text-yara-signatures).
 
 ### 3. Script _retdec-signature-from-library-creator.sh_
 This script is responsible for creation of signatures during decompilation with `--static-code-archive` option. However, default settings do not always provide best results. You may create better signatures with direct use of this script before decompilation. Most interesting options are:
