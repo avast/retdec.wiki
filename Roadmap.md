@@ -22,6 +22,7 @@ Things from here will eventually be moved to _Mid-term plan_, new tasks will be 
 * Improve and expand available documentation.
 * Try to use LLVM PDB parser instead of our `pdbparser` library.
 * Decompilation of x86-64.
+* Use python instead of bash for our scripts ([#147](https://github.com/avast-tl/retdec/issues/147)).
 * Decompilation of 64-bit MIPS.
 * Decompilation of 64-bit PowerPC.
 * Decompilation of 64-bit ARM.
