@@ -19,6 +19,7 @@ Things from here will eventually be moved to _Mid-term plan_, new tasks will be 
 * Refactor `capstone2llvmir` - release `v2.0` with stable and clean API, hide implementation details from public API.
 * Merge and rewrite `bin2llvmir`'s passes `decoder` and `control-flow` into a single pass -> more accurate code discovery -> better LLVM IR -> better control flow -> all passes and optimizations should be faster and more accurate -> better output.
 * Analyze outputs from reported issues and a few binaries representative for every supported architecture, identify major problems in output quality, try to solve them.
+* Analyze cases when LLVM optimizations work against us and try to solve them (e.g. [#169](https://github.com/avast-tl/retdec/issues/169)).
 * Improve and expand available documentation.
 * Try to use LLVM PDB parser instead of our `pdbparser` library.
 * Decompilation of x86-64.
