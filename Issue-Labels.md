@@ -27,6 +27,7 @@ An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDe
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-docs` - Metacomponent for any documentation-related issues.
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-build-system` - Metacomponent for any build-system-related issues (e.g. CMake).
   * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-continuous-integration` - Metacomponent for any continuous-integration-related issues.
+  * ![#FFC274](https://placehold.it/15/FFC274/000000?text=+) `C-support` - Metacomponent for any support-packages-related issues.
 * Development. What could you help us with? In general, you can help us with any open, unassigned issue(s). However, some issues may be tagged with the following specific labels.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - The issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we will not do it by ourselves. It is up to you or the community to do it.
