@@ -32,5 +32,9 @@ An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDe
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-help-wanted` - The issue is particularly suitable to be solved by the community. However, if it won't be, we will get to is sooner or later.
   * ![#00968A](https://placehold.it/15/00968A/000000?text=+) `D-DIY` - This could be done, but we will not do it by ourselves. It is up to you or the community to do it.
 * Tag. Miscellaneous tags.
-  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-delphi` - Issue is dealing with binaries produced from Delphi sources.
+  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-arch-<arch>` - Issue is specific to binaries produced for `<arch>` architecture (e.g. `T-arch-arm`, `T-arch-x86`).
+  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-comp-<compiler>` - Issue is specific to binaries produced with `<compiler>` compiler (e.g. `T-comp-gcc`, `T-comp-clang`).
+  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-format-<format>` - Issue is specific to binaries in `<format>` object file format (e.g. `T-format-elf`, `T-format-pe`).
+  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-lang-<language>` - Issue is specific to binaries produced from sources written in `<language>` (e.g. `T-lang-c++`, `T-lang-delphi`).
   * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-nondeterminism` - From time to time, nondeterminism appears in some part of RetDec. We would like to get rid of it and be as deterministic as possible.
+  * ![#000000](https://placehold.it/15/000000/000000?text=+) `T-<misc>` - Other miscellaneous tags.
