@@ -18,6 +18,7 @@ An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDe
   * ![#cc317c](https://placehold.it/15/cc317c/000000?text=+) `Q-question` - Someone asks something we (anyone) answer(s) and close.
   * ![#cc317c](https://placehold.it/15/cc317c/000000?text=+) `Q-discussion` - Requires or encourages further conversation to figure out what to do.
 * Status. What is the current issue's state?
+  * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-cannot-reproduce`
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-invalid`
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-wontfix`
   * ![#cccccc](https://placehold.it/15/cccccc/000000?text=+) `S-duplicate`
