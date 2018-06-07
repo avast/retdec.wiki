@@ -53,6 +53,11 @@ Note: If you use 64-bit MSYS2 and the command below fails with errors, see [#30]
 
 You can also install additional applications if you want (e.g. `make`, `git`, `gdb`, `man`), but they are not necessary for running RetDec or related tools.
 
+### Tools for regression tests
+
+If you plan to run [regression tests](https://github.com/avast-tl/retdec-regression-tests-framework) you also need to following:
+* 32-bit compiler: `pacman -S mingw-w64-i686-gcc`
+
 ## Troubleshooting
 
 ### When running 'pacman -S tar upx bc wget', I get errors of the form 'failed retrieving file from repo.msys2.org : Maximum file size exceeded'.
