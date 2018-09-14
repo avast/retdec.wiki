@@ -7,8 +7,8 @@ This wiki page describes how x86 FPU (x87) instruction semantics is modeled in _
 * `st(0)` denotes register at the top of the stack, `st(i)` denotes register at distance `i` from the top of the stack.
 * Numbers are pushed onto the stack from memory, and popped off the stack to memory.
 * FPU instructions generally work on:
-  * Single register on top of the stack: st(0).
-  * Two registers on top of the stack: st(0), st(1).
+  * Single register on top of the stack: `st(0)`.
+  * Two registers on top of the stack: `st(0)`, `st(1)`.
   * Two registers, one on top of the stack: `st(0)`, one on specified offset `i` from the top of the stack: `st(i)`.
 * Example:
 ```
