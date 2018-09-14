@@ -1,0 +1,1 @@
+This wiki page describes how x86 FPU (x87) instructions' semantics is modeled in _capstone2llvmir_ library.
