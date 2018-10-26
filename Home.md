@@ -3,7 +3,7 @@ Welcome to RetDec wiki!
 # Contents
 
 * Libraries and tools
-  * Capstone2llvmir
+  * [Capstone2llvmir](https://github.com/avast-tl/retdec/wiki/Capstone2LlvmIr)
     * [x86 FPU semantic model](https://github.com/avast-tl/retdec/wiki/x86-FPU-semantic-model)
 
 * Development
