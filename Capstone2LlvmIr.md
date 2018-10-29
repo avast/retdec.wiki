@@ -1,6 +1,8 @@
 Capstone2LlvmIr library translates given binary data to sequences of LLVM IR instructions. It uses [Capstone Engine](http://www.capstone-engine.org/) to disassemble the data into assembly instructions, and then uses C++ routines to generate LLVM IR sequences equivalent to these assembly instructions.
 
-**Basic design principle**: Assembly instruction translation must be performed by a simple mapping between Capstone instruction and LLVM IR sequence template. Variable template parts are generated using the information about concrete assembly instruction provided by Capstone representation. Complex reasoning about an entire LLVM module, or its modifications beyond the scope of the currently translated instruction must not be performed.
+## Basic design principle
+
+Assembly instruction translation must be performed by a simple mapping between Capstone instruction and LLVM IR sequence template. Variable template parts are generated using the information about concrete assembly instruction provided by Capstone representation. Complex reasoning about an entire LLVM module, or its modifications beyond the scope of the currently translated instruction must not be performed.
 
 ## Capstone2LlvmIr's ambitions regarding the scope of translated instructions
 
@@ -71,7 +73,7 @@ First, translator module for the given architecture (x86 in this case) is create
     ; void (i1 condition, i<architecture_size> target_address)
     declare void @__pseudo_cond_branch(i1, i32)
     ```
-    These denote control-flow-changing operations - call, return, branch, conditional branch. All these operations have their equivalent instructions in LLVM IR, but we do not use them and generate calls to these pseudo functions instead. The problem with LLVM IR control flow instruction is that they require target labels to branch to - they do not accept targets in a form of integer addresses. Properly creating labels require complex reasoning about control flow in the entire module, and modifications of module outside the scope of sequence that is being currently generated - both go against the basic Capstone2LlvmIr design principle. These processes are to be performed by Capstone2LlvmIr users. In other words, Capstone2LlvmIr generates a semi-finished product that needs to be further analysed and modified.
+    These denote control-flow-changing operations - call, return, branch, conditional branch. All these operations have their equivalent instructions in LLVM IR, but we do not use them and generate calls to these pseudo functions instead. The problem with LLVM IR control flow instruction is that they require target labels to branch to - they do not accept targets in a form of integer addresses. Properly creating labels require complex reasoning about control flow in the entire module, and modifications of module outside the scope of sequence that is currently being generated - both go against the basic Capstone2LlvmIr design principle. These processes are to be performed by Capstone2LlvmIr users. In other words, Capstone2LlvmIr generates a semi-finished product that needs to be further analysed and modified.
 
     3. Architecture specific registers - all registers that the architecture contains are generated as global variables. E.g. for x86:
     ```llvm
@@ -134,8 +136,8 @@ Translating data `05 34 12 00 00` of size `5` at address `0x1000`, and placing t
                         avx 0 m:  false
 ```
 2. Find translation routine that implements LLVM IR sequence template for the given Capstone assembly instruction (`X86_INS_ADD` in this case). Every translator module defines a map that may assign a translation routine to Capstone instruction ID: `capstone_insn_id -> translation_routine`. There are the following three possibilities (corresponding to Capstone2LlvmIr's instruction translating modes, see the discussion above):
-    1. Capstone ID is mapped to an ID-specific routine. The routine implements full instruction semantics, or instruction-specific intrinsic call. Sometimes, if their behavior is similar, more ID are mapped to the same routine.
-    2. Capstone ID is mapped to a specific pseudo assembly generation method. These methods semi-automatically generate calls to pseudo assembly functions - they use Capstone-provided instruction info (i.e. operands), but  use this info to generate a specific predefined pattern. The instruction's data flow is therefore explicitly stated and not guess. Examples of such functions:
+    1. Capstone ID is mapped to an ID-specific routine. The routine implements either a full instruction semantics, or instruction-specific intrinsic call. Sometimes, if their behavior is similar, more IDs are mapped to the same routine.
+    2. Capstone ID is mapped to a specific pseudo assembly generation method. These methods semi-automatically generate calls to pseudo assembly functions - they use Capstone-provided instruction info (i.e. operands), but  use this info to generate a specific predefined pattern. The instruction's data flow is therefore explicitly stated and not guessed. Examples of such functions:
     ```
     __asm_<mnem>(op0)
     op0 = __asm_<mnem>(op0)
@@ -222,4 +224,4 @@ Currently, the members of RetDec team work on the following areas:
 - 64-bit ARM support.
 - Support for advanced x86 extension sets (MMX, SSEx, etc.).
 
-
+If you would like to help, please contact us. Possible tasks range from simple tagging of unhandled instructions with specific pseudo assembly generation methods, through intermediate full semantic modeling, to writing an entire modules for unsupported architectures.
