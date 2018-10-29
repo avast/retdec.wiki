@@ -224,4 +224,4 @@ Currently, the members of RetDec team work on the following areas:
 - 64-bit ARM support.
 - Support for advanced x86 extension sets (MMX, SSEx, etc.).
 
-If you would like to help, please contact us. Possible tasks range from simple tagging of unhandled instructions with specific pseudo assembly generation methods, through intermediate full semantic modeling, to writing an entire modules for unsupported architectures.
+If you would like to help, please contact us. Possible tasks range from simple tagging of unhandled instructions with specific pseudo assembly generation methods, through intermediate full semantic modeling, to writing entire modules for unsupported architectures.
