@@ -10,7 +10,7 @@ The bulk of work on adding a new architecture is isolated to _capstone2llvmir_ l
 
 # List of actions
 
-1. Browse RetDec [issues](https://github.com/avast-tl/retdec/issues) and try to find an issue demanding adding a support for the architecture you are interested in (e.g. [#9](https://github.com/avast-tl/retdec/issues/9)).
+1. Browse RetDec [issues](https://github.com/avast-tl/retdec/issues) and try to find an issue asking for adding a support for the architecture you are interested in (e.g. [#9](https://github.com/avast-tl/retdec/issues/9)).
    * If such an issue exists, carefully study the comments. Maybe there are some problems you should be aware of. Maybe someone is already working on it. If you decide to work on it yourself, please let us and others know - write a comment, provide a link to your fork, etc.
    * If such an issue doesn't yet exist, create it (e.g. [#494](https://github.com/avast-tl/retdec/issues/494)), and let us/others know you are working on it.
 2. Take a look at the [capstone-dumper](https://github.com/avast-tl/capstone-dumper) tool. If the architecture you plan to implement is not yet supported, implement a module for it. Take inspiration from other modules - it is quite straightforward. This is beneficial because:
