@@ -19,7 +19,7 @@ The bulk of work on adding a new architecture is isolated to _capstone2llvmir_ l
    * Others will be able to inspect instructions for this architecture. (Please send us a Pull Request once you are finished.)
 3. Add a new module to [capstone2llvmir](https://github.com/avast-tl/retdec/tree/master/include/retdec/capstone2llvmir) library.
    * Study library's [general design](https://github.com/avast-tl/retdec/wiki/Capstone2LlvmIr).
-   * Enable the new architecture in [deps/capstone/CMakeLists.txt](https://github.com/avast-tl/retdec/blob/master/deps/capstone/CMakeLists.txt) (e.g. _-DCAPSTONE_ARM64_SUPPORT=ON_).
+   * Enable the new architecture in [deps/capstone/CMakeLists.txt](https://github.com/avast-tl/retdec/blob/master/deps/capstone/CMakeLists.txt) (e.g. `-DCAPSTONE_ARM64_SUPPORT=ON`).
    * Take heavy inspiration in modules for other architectures. They are all very similar in design. Keep the same design and just adapt it to the specifics of the selected architecture.
    * Write [unit tests](https://github.com/avast-tl/retdec/tree/master/tests/capstone2llvmir) as you go. Again, just adapt what is already used in the existing modules.
    * Don't try to implement all/many instructions right away. Implement only the core set and move to other steps in this list. You can come back later and add more instructions if/when necessary. Keep in mind that some instructions [should not be implemented](https://github.com/avast-tl/retdec/wiki/Capstone2LlvmIr#capstone2llvmirs-ambitions-regarding-the-scope-of-translated-instructions) at all.
