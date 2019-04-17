@@ -20,7 +20,7 @@ Decompilation is one thing, but if someone would like to use RetDec framework fo
 
 ## General library structure
 
-[![Capstone2LlvmIr diagram](https://github.com/avast-tl/retdec/wiki/images/capstone2llvmir-diagram.png)](https://github.com/avast-tl/retdec/wiki/images/capstone2llvmir-diagram.png)
+[![Capstone2LlvmIr diagram](https://github.com/avast/retdec/wiki/images/capstone2llvmir-diagram.png)](https://github.com/avast/retdec/wiki/images/capstone2llvmir-diagram.png)
 
 There are several ways we can divide the library:
 * Public vs. hidden parts:
@@ -37,7 +37,7 @@ There are several ways we can divide the library:
 
 See comments in public headers for public interface documentation.
 
-See [Capstone2LlvmIrTool](https://github.com/avast-tl/retdec/tree/master/src/capstone2llvmirtool) or [Bin2LlvmIr's decoder module](https://github.com/avast-tl/retdec/tree/master/src/bin2llvmir/optimizations/decoder) for examples of Capstone2LlvmIr usage.
+See [Capstone2LlvmIrTool](https://github.com/avast/retdec/tree/master/src/capstone2llvmirtool) or [Bin2LlvmIr's decoder module](https://github.com/avast/retdec/tree/master/src/bin2llvmir/optimizations/decoder) for examples of Capstone2LlvmIr usage.
 
 ## How Capstone2LlvmIr library works
 
@@ -55,7 +55,7 @@ First, translator module for the given architecture (x86 in this case) is create
     ```llvm
     @_asm_program_counter = internal global i64 0
     ; ...
-    ; add eax, 0x1234 @ 0x1000 
+    ; add eax, 0x1234 @ 0x1000
       store volatile i64 4096, i64* @_asm_program_counter
       ; ... LLVM IR sequence for the add instruction
     ; sub ebx, 0x1234 @ 0x1005
@@ -85,7 +85,7 @@ First, translator module for the given architecture (x86 in this case) is create
     ; ...
     ```
     4. Architecture specific [data layout](https://llvm.org/docs/LangRef.html#data-layout).
-    5. Architecture-specific environment. E.g. pseudo functions used in [x86 FPU semantic model](https://github.com/avast-tl/retdec/wiki/x86-FPU-semantic-model).
+    5. Architecture-specific environment. E.g. pseudo functions used in [x86 FPU semantic model](https://github.com/avast/retdec/wiki/x86-FPU-semantic-model).
 
 Second, translator can be used to translate the given binary data, of a given size, on a given address, and place the result at the given position in the LLVM IR module.
 
@@ -96,7 +96,7 @@ Translating data `05 34 12 00 00` of size `5` at address `0x1000`, and placing t
                 id     :  8 (add)
                 addr   :  1000
                 size   :  5
-                bytes  :  05 34 12 00 00 
+                bytes  :  05 34 12 00 00
                 mnem   :  add
                 op str :  eax, 0x1234
         Detail info:
@@ -106,7 +106,7 @@ Translating data `05 34 12 00 00` of size `5` at address `0x1000`, and placing t
                 groups :  0
         Architecture-dependent info:
                 prefix :  00 00 00 00  (-, -, -, -)
-                opcode :  05 00 00 00 
+                opcode :  05 00 00 00
                 rex    :  0
                 addr sz:  4
                 modrm  :  0
