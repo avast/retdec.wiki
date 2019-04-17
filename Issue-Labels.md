@@ -1,4 +1,4 @@
-An overview of [labels](https://github.com/avast-tl/retdec/labels) used in RetDec and related tools:
+An overview of [labels](https://github.com/avast/retdec/labels) used in RetDec and related tools:
 * Type. What is the general nature of the issue?
   * ![#ee0701](https://placehold.it/15/ee0701/000000?text=+) `bug` - An error that causes a tool to produce an incorrect or unexpected result, or to behave in unintended ways.
   * ![#023BCA](https://placehold.it/15/023BCA/000000?text=+) `enhancement` - An improvement of existing features.
