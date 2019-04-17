@@ -12,7 +12,7 @@ This option creates files with YARA signatures from the given library and uses t
 
 ### 2. Option `--static-code-sigfile path/to/signatures.yara` of `retdec-decompiler.sh`
 
-This option uses already created rules by a previous decompilation with the `--static-code-archive path/to/library.a` option or by using the `retdec-signature-from-library-creator.sh` script (see below). Input files can be either text `.yara` or [compiled `.yarac` files](https://github.com/avast-tl/retdec/wiki/Removing-statically-linked-code#compilation-of-text-yara-signatures).
+This option uses already created rules by a previous decompilation with the `--static-code-archive path/to/library.a` option or by using the `retdec-signature-from-library-creator.sh` script (see below). Input files can be either text `.yara` or [compiled `.yarac` files](https://github.com/avast/retdec/wiki/Removing-statically-linked-code#compilation-of-text-yara-signatures).
 
 ### 3. Script `retdec-signature-from-library-creator.sh`
 
@@ -32,7 +32,7 @@ This option turns on logging. Log files contain partially processed functions th
 
 ## Compilation of Text .yara Signatures
 
-To achieve faster statically linked code detection, you can use the `yarac` tool to compile text `.yara` files. To do this, you need to use the exactly same version of `yarac` as is currently used in the decompiler. You can find a compatible `yarac` executable in the project build directory (currently, it is not installed to the installation directory), or you can use our [YARA fork](https://github.com/avast-tl/yara/tree/retdec) (be sure you are using the `retdec` branch).
+To achieve faster statically linked code detection, you can use the `yarac` tool to compile text `.yara` files. To do this, you need to use the exactly same version of `yarac` as is currently used in the decompiler. You can find a compatible `yarac` executable in the project build directory (currently, it is not installed to the installation directory), or you can use our [YARA fork](https://github.com/avast/yara/tree/retdec) (be sure you are using the `retdec` branch).
 
 ## Microsoft Visual C++
 
