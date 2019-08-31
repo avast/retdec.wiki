@@ -58,9 +58,9 @@ The current JSON schema is the following:
 * All the values are of the string data type.
 * `language` key identifies the high-level language being tokenized. Possible `<language_ID>` values:
 
-| Value  | Description |
-| ------------- | ------------- |
-| C  | C language |
+   | Value  | Description |
+   | ------------- | ------------- |
+   | C  | C language |
 
 * Source code is serialized in an array of token objects in a `tokens` array.
 * Token object contains the following entries:
@@ -68,58 +68,58 @@ The current JSON schema is the following:
    * Value `val` which holds the actual token string as would appear in the source code.
    * Token type with key `kind` and the following possible values:
 
-| Value  | Description | Example(s) |
-| ------------- | ------------- | ------------- |
-| `nl` | New line. | `"\n"` |
-| `ws` | Any consecutive sequence of white spaces. | `"    "` |
-| `punc` | A single punctuation character. | `"("` `")"` `"{"` `"}"` `"["` `"]"` `";"` |
-| `op` | Operand. | `"=="` `"-"` `"+"` `"*"` `"->"` `"."` |
-| `i_var` | Global/Local variable identifier. | `"global_var"` |
-| `i_mem` | Structure/Class member identifier. | `"entry_1"` |
-| `i_lab` | Label identifier. | `"label_0x1234"` |
-| `i_fnc` | Function identifier. | `"ackermann"` |
-| `i_arg` | Function argument identifier. | `"argv"` |
-| `keyw` | High-level-language keyword. | `"while"` |
-| `type` | Data type. | `"uint64_t"` |
-| `preproc` | Preprocessor directive. | `"#include"` |
-| `inc` | String used in an `#include` preprocessor directive. Including `<>`. | `"<stdlib.h>"` |
-| `l_bool` | Boolean literal. | `"true"` `"false"` |
-| `l_int` | Integer literal. Including potential prefixes and suffixes. | `"123"` `"0x213A"` `"1234567890123456789LL"` |
-| `l_fp` | Floating point literal. Including potential prefixes and suffixes. | `"3.14"` `"123.456e-67"` |
-| `l_str` | String literal. Including properly escaped `""`. | `"\"ackerman( %d , %d ) = %d\\n\""` |
-| `l_sym` | Symbolic literal. | `"UNDEFINED"` |
-| `l_ptr` | Pointer literal. | `"NULL"` |
-| `cmnt` | Comment. Including delimiter like `//` or `/* */`. | `"// Detected compiler/packer: gcc (4.7.2)"` |
+   | Value  | Description | Example(s) |
+   | ------------- | ------------- | ------------- |
+   | `nl` | New line. | `"\n"` |
+   | `ws` | Any consecutive sequence of white spaces. | `"    "` |
+   | `punc` | A single punctuation character. | `"("` `")"` `"{"` `"}"` `"["` `"]"` `";"` |
+   | `op` | Operand. | `"=="` `"-"` `"+"` `"*"` `"->"` `"."` |
+   | `i_var` | Global/Local variable identifier. | `"global_var"` |
+   | `i_mem` | Structure/Class member identifier. | `"entry_1"` |
+   | `i_lab` | Label identifier. | `"label_0x1234"` |
+   | `i_fnc` | Function identifier. | `"ackermann"` |
+   | `i_arg` | Function argument identifier. | `"argv"` |
+   | `keyw` | High-level-language keyword. | `"while"` |
+   | `type` | Data type. | `"uint64_t"` |
+   | `preproc` | Preprocessor directive. | `"#include"` |
+   | `inc` | String used in an `#include` preprocessor directive. Including `<>`. | `"<stdlib.h>"` |
+   | `l_bool` | Boolean literal. | `"true"` `"false"` |
+   | `l_int` | Integer literal. Including potential prefixes and suffixes. | `"123"` `"0x213A"` `"1234567890123456789LL"` |
+   | `l_fp` | Floating point literal. Including potential prefixes and suffixes. | `"3.14"` `"123.456e-67"` |
+   | `l_str` | String literal. Including properly escaped `""`. | `"\"ackerman( %d , %d ) = %d\\n\""` |
+   | `l_sym` | Symbolic literal. | `"UNDEFINED"` |
+   | `l_ptr` | Pointer literal. | `"NULL"` |
+   | `cmnt` | Comment. Including delimiter like `//` or `/* */`. | `"// Detected compiler/packer: gcc (4.7.2)"` |
 * Token `kind` and `val` entries must always be used together, i.e. one is never used without the other.
 * Concatenating all the `val` entries produces exactly the same string as would be generated using the `plain` format option.
 * Address entry does not have to be present in every token object. If it is missing, the token is associated with the last address entry.
 * Address entry can be used without `kind` and `val` entries. In such a case, it effectively sets associated address for the upcoming tokens.
-  ```js
-  {
-      "addr" : "0x80498e8"
-  },
-  // sequence of tokens associated with address 0x80498e8
-  {
-      "addr" : "0x80498f4"
-  },
-  // sequence of tokens associated with address 0x80498f4
-  ```
+   ```js
+   {
+       "addr" : "0x80498e8"
+   },
+   // sequence of tokens associated with address 0x80498e8
+   {
+       "addr" : "0x80498f4"
+   },
+   // sequence of tokens associated with address 0x80498f4
+   ```
 * Not all tokens must (or can) be associated with an assembly address. Such tokens are associated with and empty address:
-  ```js
-  {
-      "addr" : "0x80498e8"
-  },
-  // sequence of tokens associated with address 0x80498e8
-  {
-      "addr" : ""
-  },
-  // sequence of tokens unassociated with any address
-  ```
+   ```js
+   {
+       "addr" : "0x80498e8"
+   },
+   // sequence of tokens associated with address 0x80498e8
+   {
+       "addr" : ""
+   },
+   // sequence of tokens unassociated with any address
+   ```
 * Token-to-address association is not intrinsically line-based. For example, the following line:
-  ```c
-  printf("ackerman( %d , %d ) = %d\n", x, y, result);
-  ```  
-  can be broken down to several pieces, each associated with a different assembly instruction:
+   ```c
+   printf("ackerman( %d , %d ) = %d\n", x, y, result);
+   ```  
+   can be broken down to several pieces, each associated with a different assembly instruction:
    * `printf(` - associated with `CALL` instruction.
    * `"ackerman( %d , %d ) = %d\n"` - associated with `LOAD` instruction loading the call argument.
    * `, x` - associated with `LOAD` instruction loading the call argument.
