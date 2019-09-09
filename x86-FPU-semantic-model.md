@@ -98,13 +98,13 @@ store i3 %24, i3* @fpu_stat_TOP                              ; decrement TOP -> 
   * `DD /3      FSTP m64fp      Copy ST(0) to m64fp and pop register stack.`
 ```llvm
 %27 = load i3, i3* @fpu_stat_TOP                       ; get the current TOP
-%28 = call x86_fp80 @__frontend_reg_load.fpr(i3 %27)   ; get value from the data slot at the current top
+%28 = call x86_fp80 @__x87_reg_load.fpr(i3 %27)   ; get value from the data slot at the current top
 %29 = load i32, i32* @esp                              ; get stack pointer
 %30 = add i32 %29, 4                                   ; add +4 to stack pointer
 %31 = fptrunc x86_fp80 %28 to double                   ; convert fp80 value to double value
 %32 = inttoptr i32 %30 to double*                      ; convert esp+4 value to double pointer
 store double %31, double* %32                          ; store FP vlaue to esp+4
-call void @__frontend_reg_store.fpu_tag(i3 %27, i2 -1) ; clear the current tag slot
+call void @__x87_reg_store.fpu_tag(i3 %27, i2 -1) ; clear the current tag slot
 %33 = add i3 %27, 1                                    ; increment TOP
 store i3 %33, i3* @fpu_stat_TOP                        ; increment TOP -> it points to the next FPU stack slot -> the current one was skipped = poped
 ```
@@ -115,14 +115,14 @@ store i3 %33, i3* @fpu_stat_TOP                        ; increment TOP -> it poi
 ```llvm
 %60 = load i3, i3* @fpu_stat_TOP                          ; get the current TOP
 %61 = add i3 %60, 1                                       ; increment TOP
-%62 = call x86_fp80 @__frontend_reg_load.fpr(i3 %61)      ; get st(1) - value below the current top (top + 1)
-%63 = call x86_fp80 @__frontend_reg_load.fpr(i3 %60)      ; get st(0) - value at the current top
+%62 = call x86_fp80 @__x87_reg_load.fpr(i3 %61)      ; get st(1) - value below the current top (top + 1)
+%63 = call x86_fp80 @__x87_reg_load.fpr(i3 %60)      ; get st(0) - value at the current top
 %64 = fmul x86_fp80 %62, %63                              ; st(1) * st(0)
 %65 = fcmp oeq x86_fp80 %64, 0xK00000000000000000000      ; compute tag based on value to set
 %66 = select i1 %65, i2 1, i2 0                           ; compute tag based on value to set
-call void @__frontend_reg_store.fpu_tag(i3 %61, i2 %66)   ; set computed tag to st(1) tag slot
-call void @__frontend_reg_store.fpr(i3 %61, x86_fp80 %64) ; set computed value to st(1)
-call void @__frontend_reg_store.fpu_tag(i3 %60, i2 -1)    ; clear the current TOP tag slot
+call void @__x87_reg_store.fpu_tag(i3 %61, i2 %66)   ; set computed tag to st(1) tag slot
+call void @__x87_reg_store.fpr(i3 %61, x86_fp80 %64) ; set computed value to st(1)
+call void @__x87_reg_store.fpu_tag(i3 %60, i2 -1)    ; clear the current TOP tag slot
 %67 = add i3 %60, 1                                       ; increment TOP
 store i3 %67, i3* @fpu_stat_TOP                           ; increment TOP -> st(0) is poped, st(1) becomes st(0)
 ```
