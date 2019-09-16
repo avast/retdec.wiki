@@ -10,7 +10,6 @@ Welcome to RetDec wiki!
     * [x86 FPU semantic model](https://github.com/avast/retdec/wiki/x86-FPU-semantic-model)
 
 * Development
-  * [Roadmap](https://github.com/avast/retdec/wiki/Roadmap)
   * [Issue Labels](https://github.com/avast/retdec/wiki/Issue-Labels)
   * [Project Repository Structure](https://github.com/avast/retdec/wiki/Project-Repository-Structure)
   * [Contribution Guidelines](https://github.com/avast/retdec/wiki/Contribution-Guidelines)
