@@ -6,6 +6,7 @@ Welcome to RetDec wiki!
   * [Outputs](https://github.com/avast/retdec/wiki/Decompiler-outputs)
 
 * Libraries and tools
+  * [Overview](https://github.com/avast/retdec/wiki/Repository-Overview)
   * [Capstone2LlvmIr](https://github.com/avast/retdec/wiki/Capstone2LlvmIr)
     * [x86 FPU semantic model](https://github.com/avast/retdec/wiki/x86-FPU-semantic-model)
 
