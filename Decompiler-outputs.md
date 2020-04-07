@@ -30,7 +30,7 @@ Stops the decompilation process after the given tool. The natural consequence is
 
 Parsing high-level-language source code is not trivial. However, 3rd-party reversing tools might need to do just that in order to make use of output from RetDec. Furthermore, additional meta-information may be required to enhance user experience or automated analysis - information that is hard to convey in a traditional high-level-language source code. Usage examples:
 * Syntax highlighting in [RetDec IDA plugin](https://github.com/avast/retdec-idaplugin).
-* Relations between decompiled output lines/elements and the original disassembly instructions in [RetDec IDA plugin](https://github.com/avast/retdec-idaplugin) and [RetDec Radare2 plugin](https://github.com/securisec/r2retdec).
+* Relations between decompiled output lines/elements and the original disassembly instructions in [RetDec IDA plugin](https://github.com/avast/retdec-idaplugin) and [RetDec Radare2 plugin](https://github.com/avast/retdec-r2plugin).
 
 In order to make these applications possible, RetDec offers an option (see the previous section) to generate its output as a sequence of annotated lexer tokens into a JSON format. Two JSON flavors can be generated:
 * Human-readable JSON containing proper indentation (option `json-human`).
