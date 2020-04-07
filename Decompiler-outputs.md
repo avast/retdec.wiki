@@ -1,5 +1,3 @@
-**!!! Some features described here were not yet merged to `master` !!!**
-
 This page describes various RetDec decompilation outputs.
 
 # Generated files
