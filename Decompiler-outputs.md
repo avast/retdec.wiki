@@ -71,7 +71,7 @@ The current JSON schema is the following:
    | `nl` | New line. | `"\n"` |
    | `ws` | Any consecutive sequence of white spaces. | `"    "` |
    | `punc` | A single punctuation character. | `"("` `")"` `"{"` `"}"` `"["` `"]"` `";"` |
-   | `op` | Operand. | `"=="` `"-"` `"+"` `"*"` `"->"` `"."` |
+   | `op` | Operator. | `"=="` `"-"` `"+"` `"*"` `"->"` `"."` |
    | `i_var` | Global/Local variable identifier. | `"global_var"` |
    | `i_mem` | Structure/Class member identifier. | `"entry_1"` |
    | `i_lab` | Label identifier. | `"label_0x1234"` |
