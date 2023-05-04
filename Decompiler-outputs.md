@@ -13,18 +13,16 @@ As you can see, the output file names are generated simply by adding proper suff
 
 # Output generation options
 
-The following decompilation script (`retdec-decompiler.py`) options control the output generation process:
+The following options of `retdec-decompiler` application control the output generation process:
+
 * `-o FILE, --output FILE`
 If specified, the main decompilation output is stored to `FILE` instead of `<input_file>.c`. Furthermore, `FILE` (without a potential suffix) is used as a base name to generate other output file names: `<FILE_w/o_suffix>.{dsm, bc, ll, config.json}`.
-* `-l LANGUAGE, --target-language LANGUAGE`
-Sets the target high-level language to generate. Currently, only the C language is supported.
-Note: There used to be a `py` option generating a pseudo Python output. It was removed because it was scarcely tested, infrequently used by users, and it made adding new features harder and slower.
 * `-f OUTPUT_FORMAT, --output-format OUTPUT_FORMAT`
 The default `plain` option generates the main decompilation output directly as a high-level-language source code into an associated text file (e.g. C source code into a `*.c` file). The `json` and `json-human` options generate the output source code as a stream of lexer tokens, plus additional information. See the section below for a detailed format description. The suffix of the main decompilation output file is changed to `.json`.
 * `--cleanup`
 Removes temporary files created during decompilation. Only the main decompilation output file and the disassembly file are preserved.
-* `--stop-after`
-Stops the decompilation process after the given tool. The natural consequence is that only output files generated up to that point are created.
+
+See `retdec-decompiler --help` for more info an all the available options.
 
 # JSON output file format
 
