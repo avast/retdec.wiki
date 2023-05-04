@@ -9,7 +9,6 @@ Welcome to RetDec wiki!
   * [Overview](https://github.com/avast/retdec/wiki/Repository-Overview)
   * [Capstone2LlvmIr](https://github.com/avast/retdec/wiki/Capstone2LlvmIr)
     * [x86 FPU semantic model](https://github.com/avast/retdec/wiki/x86-FPU-semantic-model)
-  * [RetDec](https://github.com/avast/retdec/wiki/RetDec-library)
 
 * Development
   * [Issue Labels](https://github.com/avast/retdec/wiki/Issue-Labels)
