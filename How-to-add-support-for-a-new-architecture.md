@@ -28,8 +28,8 @@ The bulk of work on adding a new architecture is isolated to the `capstone2llvmi
 4. Add support for the new architecture to [capstone2llvmirtool](https://github.com/avast/retdec/tree/master/src/capstone2llvmirtool).
     * This is very similar to `capstone-dumper`, but instead of dumping info about an instruction, it translate it to a sequence of LLVM IR using the `capstone2llvmir` library.
 5. Add and enable the new architecture throughout RetDec. (We can help you with this.)
-   * Add the architecture to [retdec-config](https://github.com/avast/retdec/blob/master/include/retdec/config/architecture.h).
-   * Add and enable the architecture in [retdec-decompiler.py](https://github.com/avast/retdec/blob/master/scripts/retdec-decompiler.py).
+   * Add the architecture [here](https://github.com/avast/retdec/blob/master/include/retdec/common/architecture.h).
+   * Add and enable the architecture in [retdec-decompiler](https://github.com/avast/retdec/blob/master/src/retdec-decompiler).
    * Add [ABI](https://github.com/avast/retdec/tree/master/include/retdec/bin2llvmir/providers/abi) for the architecture.
    * Add support for the architecture to [bin2llvmir/utils/capstone](https://github.com/avast/retdec/blob/master/include/retdec/bin2llvmir/utils/capstone.h) and [bin2llvmir/config](https://github.com/avast/retdec/blob/master/include/retdec/bin2llvmir/providers/config.h).
    * Add support for the architecture to [bin2llvmir/decoder](https://github.com/avast/retdec/tree/master/include/retdec/bin2llvmir/optimizations/decoder).
