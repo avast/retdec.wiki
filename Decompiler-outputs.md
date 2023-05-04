@@ -22,7 +22,7 @@ The default `plain` option generates the main decompilation output directly as a
 * `--cleanup`
 Removes temporary files created during decompilation. Only the main decompilation output file and the disassembly file are preserved.
 
-See `retdec-decompiler --help` for more info an all the available options.
+Run `retdec-decompiler --help` for more info an all the available options.
 
 # JSON output file format
 
